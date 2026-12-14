@@ -1,19 +1,19 @@
-# Constantine-max
+# Kostiantyn Yeremieiev
 
-I build practical products at the intersection of automation, crypto analytics, and multilingual web experiences.
+Junior Software Developer working with TypeScript and Python.
 
-## Featured projects
+I build web applications, Telegram bots and command-line tools. My projects focus on making technical data easier to read and verify.
 
-- [Crypto Translator](https://github.com/Constantine-max/crypto-translator) — explains Ethereum transactions in plain language for web and mobile.
-- [InvestSignalBot](https://github.com/Constantine-max/InvestSignalBot) — Telegram bot for cryptocurrency market rankings powered by CoinGecko.
+[CV](https://constantine-max.github.io/) · [LinkedIn](https://www.linkedin.com/in/костянтин-єремєєв-340a77274/)
 
-## Current toolkit
+## Selected projects
 
-TypeScript · React · Next.js · Python · Telegram bots · Ethereum · Testing · Mobile development
+- **Crypto Translator** explains Ethereum transfers and token approvals from a transaction hash without requiring a wallet connection.
+- [InvestSignalBot](https://github.com/Constantine-max/InvestSignalBot) displays cryptocurrency rankings and USD prices in Telegram using the CoinGecko API.
+- [Bounty Evidence CLI](https://github.com/Constantine-max/bounty-evidence-cli) matches test results to submission criteria and flags missing evidence in a Markdown report.
 
-## What I care about
+## Tools
 
-- clear interfaces for complex technical workflows;
-- safe handling of credentials and user data;
-- useful automation that solves concrete problems;
-- products that work across languages and devices.
+- Languages — TypeScript, JavaScript, Python
+- Web and automation — React, Node.js, Telegram Bot API
+- Data and testing — REST APIs, JSON-RPC, Node.js test runner
