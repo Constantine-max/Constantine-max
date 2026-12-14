@@ -1,4 +1,4 @@
-# Kostiantyn Yeremieiev
+# Constantine Yeremieiev
 
 Junior Software Developer working with TypeScript and Python.
 
