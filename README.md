@@ -22,6 +22,6 @@ Check which submission requirements have supporting test results. The CLI writes
 
 `JavaScript` `Node.js` `JSON` `Markdown`
 
-## What I’m looking for
+## Open to work
 
-I’m looking for a junior developer role where I can build web applications, integrate APIs and write automated tests with a team.
+I’m looking for a junior developer role or internship in frontend, backend, full-stack development or automation. I’m based in Munich, Germany, and open to remote work.
