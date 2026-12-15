@@ -1,19 +1,27 @@
 # Constantine Yeremieiev
+**Junior Software Developer · TypeScript & Python**
 
-Junior Software Developer working with TypeScript and Python.
+I build web apps, Telegram bots and command-line tools. My projects help people read Ethereum transactions, compare market data and check test results against submission requirements.
 
-I build web applications, Telegram bots and command-line tools. My projects focus on making technical data easier to read and verify.
-
-[CV](https://constantine-max.github.io/) · [LinkedIn](https://www.linkedin.com/in/костянтин-єремєєв-340a77274/)
+[Portfolio](https://constantine-max.github.io/) · [Download my CV](https://constantine-max.github.io/CV.pdf) · [LinkedIn](https://www.linkedin.com/in/костянтин-єремєєв-340a77274/)
 
 ## Selected projects
 
-- **Crypto Translator** explains Ethereum transfers and token approvals from a transaction hash without requiring a wallet connection.
-- [InvestSignalBot](https://github.com/Constantine-max/InvestSignalBot) displays cryptocurrency rankings and USD prices in Telegram using the CoinGecko API.
-- [Bounty Evidence CLI](https://github.com/Constantine-max/bounty-evidence-cli) matches test results to submission criteria and flags missing evidence in a Markdown report.
+### [Crypto Translator](https://constantine-max.github.io/#crypto-translator)
+Paste an Ethereum transaction hash to see what moved or which spending permission was granted. No wallet connection is required.
 
-## Tools
+`TypeScript` `React` `Ethereum JSON-RPC`
 
-- Languages — TypeScript, JavaScript, Python
-- Web and automation — React, Node.js, Telegram Bot API
-- Data and testing — REST APIs, JSON-RPC, Node.js test runner
+### [InvestSignalBot](https://github.com/Constantine-max/InvestSignalBot)
+Compare USD prices for the top 10, 50 or 100 cryptocurrencies by market capitalization in Telegram. The bot keeps running when CoinGecko returns an error.
+
+`Python` `python-telegram-bot` `CoinGecko API`
+
+### [Bounty Evidence CLI](https://github.com/Constantine-max/bounty-evidence-cli)
+Check which submission requirements have supporting test results. The CLI writes a Markdown report that highlights missing evidence for reviewers.
+
+`JavaScript` `Node.js` `JSON` `Markdown`
+
+## What I’m looking for
+
+I’m looking for a junior developer role where I can build web applications, integrate APIs and write automated tests with a team.
