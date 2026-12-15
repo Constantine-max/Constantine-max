@@ -1,5 +1,5 @@
 # Constantine Yeremieiev
-**Junior Software Developer · TypeScript, Python & Pawn**
+**Junior Software Developer · TypeScript, Python, Pawn & Lua**
 
 I build web apps, Telegram bots and command-line tools. My projects help people read Ethereum transactions, compare market data and check test results against submission requirements.
 
